@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivityHome"
+    android:orientation="vertical"
+    android:background="@drawable/gradient_start"
+    android:gravity="center"
+    android:padding="16dp"
+    android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+    >
+
+    <fragment
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/fragment_Container"
+        app:navGraph="@navigation/main_nav"
+        android:name="androidx.navigation.fragment.NavHostFragment">
+
+    </fragment>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="@drawable/bg_navigation_bmenu"
+        android:elevation="35dp"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"
+        android:paddingBottom="5dp"
+        app:menu="@menu/bottom_nav_menu1"
+        app:itemIconSize="40dp"
+        app:itemTextAppearanceActive="@style/ActiveTextStyle"
+        app:itemTextAppearanceInactive="@style/InactiveTextStyle"
+        app:itemTextColor="@color/nav_itemcolor"
+        app:itemIconTint="@color/nav_itemcolor"
+        app:itemActiveIndicatorStyle="@color/gradient_teal2"
+        />
+
+</RelativeLayout>

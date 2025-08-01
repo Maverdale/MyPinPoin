@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivitySetup"
+    android:orientation="vertical"
+    android:background="@drawable/gradient_start"
+    android:gravity="center"
+    android:padding="16dp"
+    android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:paddingTop="50dp"
+        >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:layout_editor_absoluteY="1dp">
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/profileImage"
+                    android:layout_width="150dp"
+                    android:layout_height="150dp"
+                    android:layout_gravity="center"
+                    android:background="@drawable/circular_bg"
+                    android:padding="5dp"
+                    android:paddingBottom="10dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:srcCompat="@drawable/profile_pic"
+                    app:shapeAppearance="@style/circular"
+                    app:strokeColor="@color/white"
+                    app:strokeWidth="5dp"
+                     />
+
+                <com.google.android.material.floatingactionbutton.FloatingActionButton
+                    android:id="@+id/floatingActionButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:contentDescription="@string/backtologin"
+                    app:layout_constraintBottom_toBottomOf="@+id/profileImage"
+                    app:layout_constraintEnd_toEndOf="@+id/profileImage"
+                    app:srcCompat="@drawable/cambuton"
+                    app:shapeAppearance="@style/circular"
+                    app:strokeColor="@color/white"
+                    app:strokeWidth="5dp"
+                    >
+
+                </com.google.android.material.floatingactionbutton.FloatingActionButton>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="50sp">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/ThemeOverlay.Material3.TextInputEditText.FilledBox.Dense"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10sp"
+                    android:backgroundTint="@color/white"
+                    android:hint="Email"
+                    android:textColor="@color/white"
+                    android:textColorHint="@color/white"
+                    app:boxBackgroundColor="@color/black"
+                    app:boxCornerRadiusBottomEnd="30sp"
+                    app:boxCornerRadiusBottomStart="30sp"
+                    app:boxCornerRadiusTopEnd="30sp"
+                    app:boxCornerRadiusTopStart="30sp"
+                    app:boxStrokeColor="@color/white"
+                    app:hintTextColor="@color/white">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/email"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="@color/black"
+                        android:inputType="textCapSentences"
+                        android:textColor="@color/white"
+                        android:textColorHint="@color/white" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/ThemeOverlay.Material3.TextInputEditText.FilledBox.Dense"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10sp"
+                    android:backgroundTint="@color/white"
+                    android:hint="@string/username"
+                    android:textColor="@color/white"
+                    android:textColorHint="@color/white"
+                    app:boxBackgroundColor="@color/black"
+                    app:boxCornerRadiusBottomEnd="30sp"
+                    app:boxCornerRadiusBottomStart="30sp"
+                    app:boxCornerRadiusTopEnd="30sp"
+                    app:boxCornerRadiusTopStart="30sp"
+                    app:boxStrokeColor="@color/white"
+                    app:hintTextColor="@color/white">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/username"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="@color/black"
+                        android:inputType="textCapSentences"
+                        android:textColor="@color/white"
+                        android:textColorHint="@color/white" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <DatePicker
+                    android:id="@+id/datePicker"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:background="@drawable/background_black_rounded"
+                    android:backgroundTint="@color/black"
+                    android:calendarViewShown="false"
+                    android:datePickerMode="spinner"
+                    android:textAlignment="center"
+                    android:theme="@style/RYZZE_DATE_PICKER"
+                    app:boxBackgroundColor="@color/black"
+                    app:boxCornerRadiusBottomEnd="30sp"
+                    app:boxCornerRadiusBottomStart="30sp"
+                    app:boxCornerRadiusTopEnd="30sp"
+                    app:boxCornerRadiusTopStart="30sp"
+                    app:boxStrokeColor="@color/white"
+                    app:hintTextColor="@color/white"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/ThemeOverlay.Material3.TextInputEditText.FilledBox.Dense"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/white"
+                    android:hint="@string/password"
+                    android:paddingTop="5dp"
+                    android:textColor="@color/white"
+                    android:textColorHint="@color/white"
+                    app:boxBackgroundColor="@color/black"
+                    app:boxCornerRadiusBottomEnd="30sp"
+                    app:boxCornerRadiusBottomStart="30sp"
+                    app:boxCornerRadiusTopEnd="30sp"
+                    app:boxCornerRadiusTopStart="30sp"
+                    app:boxStrokeColor="@color/white"
+                    app:hintTextColor="@color/white">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/Passwords"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="@color/black"
+                        android:inputType="textCapSentences"
+                        android:textColor="@color/white"
+                        android:textColorHint="@color/white" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/CreateACCButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="60sp"
+                    android:layout_marginTop="10sp"
+                    android:backgroundTint="@color/gradient_teal1"
+                    android:focusedSearchResultHighlightColor="@color/white"
+                    android:soundEffectsEnabled="true"
+                    android:text="@string/create_account"
+                    android:textSize="16sp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/backtologin"
+                    android:layout_width="match_parent"
+                    android:layout_height="60sp"
+                    android:layout_marginTop="5sp"
+                    android:backgroundTint="@color/black"
+                    android:text="@string/backtologin"
+                    android:textSize="16sp" />
+
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+
+</RelativeLayout>

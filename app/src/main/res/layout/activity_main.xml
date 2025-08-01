@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/gradient_start"
+    android:gravity="center"
+    android:padding="16dp"
+    tools:context=".MainActivity"
+    android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+
+    <ImageView
+        android:id="@+id/imageView2"
+        android:layout_width="match_parent"
+        android:layout_height="633dp"
+        android:layout_marginBottom="300sp"
+        app:srcCompat="@drawable/backdrop" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="100sp">
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="50sp"
+            android:fontFamily="sans-serif"
+            android:textStyle="bold"
+            android:text="@string/app_name"
+            android:textColor="@color/black"
+            android:textSize="30sp" />
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="match_parent"
+            android:layout_height="100sp"
+            app:srcCompat="@drawable/logo"
+            android:layout_marginBottom="100sp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="10sp"
+            android:fontFamily="sans-serif"
+            android:textStyle="bold"
+            android:text="@string/sign_in"
+            android:textColor="@color/white"
+            android:textSize="16sp" />
+
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/ThemeOverlay.Material3.TextInputEditText.FilledBox.Dense"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10sp"
+            android:backgroundTint="@color/white"
+            android:hint="@string/username"
+            android:textColor="@color/white"
+            android:textColorHint="@color/white"
+            app:boxCornerRadiusBottomEnd="30sp"
+            app:boxCornerRadiusBottomStart="30sp"
+            app:boxCornerRadiusTopEnd="30sp"
+            app:boxCornerRadiusTopStart="30sp"
+            app:boxBackgroundColor="@color/black"
+            app:boxStrokeColor="@color/white"
+            app:hintTextColor="@color/white">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/username"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/black"
+                android:inputType="textCapSentences"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/ThemeOverlay.Material3.TextInputEditText.FilledBox.Dense"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/white"
+                android:hint="@string/password"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white"
+                app:boxCornerRadiusBottomEnd="30sp"
+                app:boxCornerRadiusBottomStart="30sp"
+                app:boxCornerRadiusTopEnd="30sp"
+                app:boxBackgroundColor="@color/black"
+                app:boxCornerRadiusTopStart="30sp"
+                app:boxStrokeColor="@color/white"
+                app:hintTextColor="@color/white">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/Passwords"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/black"
+                    android:inputType="textCapSentences"
+                    android:textColor="@color/white"
+                    android:textColorHint="@color/white" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/LoginButton"
+                android:layout_width="match_parent"
+                android:layout_height="60sp"
+                android:layout_marginTop="10sp"
+                android:backgroundTint="@color/gradient_teal1"
+                android:text="@string/login"
+                android:textSize="16sp"
+                android:soundEffectsEnabled="true"
+                android:focusedSearchResultHighlightColor="@color/white"
+                />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="3sp"
+                android:layout_marginTop="3sp"
+                android:fontFamily="sans-serif"
+                android:textStyle="italic"
+                android:text="Forget Password?"
+                android:textColor="@color/white"
+                android:textSize="16sp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/CreateAKNButton"
+                android:layout_width="match_parent"
+                android:layout_height="60sp"
+                android:layout_marginTop="10sp"
+                android:backgroundTint="@color/black"
+                android:text="Sign Up"
+                android:textSize="16sp" />
+
+        </LinearLayout>
+
+</RelativeLayout>

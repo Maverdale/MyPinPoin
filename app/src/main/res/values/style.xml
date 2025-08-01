@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="RYZZE_DATE_PICKER">
+        <item name="android:textColorPrimary">#FFFFFFFF</item>
+        <item name="android:colorControlNormal">#FFFFFFFF</item>
+    </style>
+    <style name="circular">
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="Base.BottomNavigationView" parent="Theme.Material3.DayNight.NoActionBar">
+    
+    </style>
+    
+    <style name="Theme.BottomNavigationView." parent="Base.BottomNavigationView">
+
+    </style>
+    
+    <style name="ActiveTextStyle" parent="TextAppearance.MaterialComponents.Caption">
+
+        <item name ="android:textSize">15dp</item>
+        <item name ="android:textStyle">bold</item>
+    </style>
+
+    <style name="InactiveTextStyle" parent="TextAppearance.MaterialComponents.Caption">
+        <item name ="android:textSize">10dp</item>
+        <item name ="android:textStyle">normal</item>
+    </style>
+</resources>

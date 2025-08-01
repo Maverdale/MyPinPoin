@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">MyPinPoin</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="sign_in">SIGN IN</string>
+    <string name="login">Login</string>
+    <string name="create_account">Create Account</string>
+    <string name="backtologin">Already have an account?</string>
+    <string name="campict"></string>
+    <string name="dashboard">Dashboard</string>
+    <string name="navigation">Navigation</string>
+    <string name="profile">Profile</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="home">Home</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="renhard">Renhard</string>
+    <string name="search">Search</string>
+</resources>
